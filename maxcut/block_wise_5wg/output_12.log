@@ -1,0 +1,559 @@
+
+############################################################
+  p_max = 4   block sizes = [1, 2, 4]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=4, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=4, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=4, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=4, b=1] p=  4  E=-11.529058  converged=True
+  η=0.960755   RMS_ent=0.895921   cpu=0.02 min
+
+  --- block_size = 2 ---
+  [p_max=4, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=4, b=2] p=  4  E=-8.163668  converged=True
+  η=0.680306   RMS_ent=1.185509   cpu=0.00 min
+
+  --- block_size = 4 ---
+  [p_max=4, b=4] p=  4  E=-9.923367  converged=True
+  η=0.826947   RMS_ent=1.233678   cpu=0.02 min
+
+############################################################
+  p_max = 6   block sizes = [1, 2, 3, 6]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=6, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=6, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=6, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=6, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=6, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=6, b=1] p=  6  E=-11.541038  converged=True
+  η=0.961753   RMS_ent=0.896649   cpu=0.04 min
+
+  --- block_size = 2 ---
+  [p_max=6, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=6, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=6, b=2] p=  6  E=-9.019217  converged=True
+  η=0.751601   RMS_ent=1.189763   cpu=0.02 min
+
+  --- block_size = 3 ---
+  [p_max=6, b=3] p=  3  E=-11.054172  converged=True
+  [p_max=6, b=3] p=  6  E=-11.444454  converged=True
+  η=0.953704   RMS_ent=0.903354   cpu=0.06 min
+
+  --- block_size = 6 ---
+  [p_max=6, b=6] p=  6  E=-11.716605  converged=True
+  η=0.976384   RMS_ent=1.029940   cpu=0.06 min
+
+############################################################
+  p_max = 8   block sizes = [1, 2, 4, 8]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=8, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=8, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=8, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=8, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=8, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=8, b=1] p=  6  E=-11.541038  converged=True
+  [p_max=8, b=1] p=  7  E=-11.910670  converged=True
+  [p_max=8, b=1] p=  8  E=-11.962597  converged=True
+  η=0.996883   RMS_ent=1.011374   cpu=0.16 min
+
+  --- block_size = 2 ---
+  [p_max=8, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=8, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=8, b=2] p=  6  E=-9.019217  converged=True
+  [p_max=8, b=2] p=  8  E=-10.948070  converged=True
+  η=0.912339   RMS_ent=0.995119   cpu=0.12 min
+
+  --- block_size = 4 ---
+  [p_max=8, b=4] p=  4  E=-9.923367  converged=True
+  [p_max=8, b=4] p=  8  E=-10.986089  converged=True
+  η=0.915507   RMS_ent=1.058980   cpu=0.12 min
+
+  --- block_size = 8 ---
+  [p_max=8, b=8] p=  8  E=-11.920453  converged=True
+  η=0.993371   RMS_ent=1.014886   cpu=0.10 min
+
+############################################################
+  p_max = 10   block sizes = [1, 2, 5, 10]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=10, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=10, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=10, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=10, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=10, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=10, b=1] p=  6  E=-11.541038  converged=True
+  [p_max=10, b=1] p=  7  E=-11.910670  converged=True
+  [p_max=10, b=1] p=  8  E=-11.962597  converged=True
+  [p_max=10, b=1] p=  9  E=-11.989930  converged=True
+  [p_max=10, b=1] p= 10  E=-11.989933  converged=True
+  η=0.999161   RMS_ent=1.002513   cpu=0.36 min
+
+  --- block_size = 2 ---
+  [p_max=10, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=10, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=10, b=2] p=  6  E=-9.019217  converged=True
+  [p_max=10, b=2] p=  8  E=-10.948070  converged=True
+  [p_max=10, b=2] p= 10  E=-11.278966  converged=True
+  η=0.939914   RMS_ent=1.049248   cpu=0.28 min
+
+  --- block_size = 5 ---
+  [p_max=10, b=5] p=  5  E=-11.511214  converged=True
+  [p_max=10, b=5] p= 10  E=-11.989052  converged=True
+  η=0.999088   RMS_ent=1.007925   cpu=0.44 min
+
+  --- block_size = 10 ---
+  [p_max=10, b=10] p= 10  E=-11.907326  converged=True
+  η=0.992277   RMS_ent=1.016746   cpu=0.33 min
+
+############################################################
+  p_max = 12   block sizes = [1, 2, 3, 4, 6, 12]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=12, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=12, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=12, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=12, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=12, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=12, b=1] p=  6  E=-11.541038  converged=True
+  [p_max=12, b=1] p=  7  E=-11.910670  converged=True
+  [p_max=12, b=1] p=  8  E=-11.962597  converged=True
+  [p_max=12, b=1] p=  9  E=-11.989930  converged=True
+  [p_max=12, b=1] p= 10  E=-11.989933  converged=True
+  [p_max=12, b=1] p= 11  E=-11.989934  converged=True
+  [p_max=12, b=1] p= 12  E=-11.989946  converged=True
+  η=0.999162   RMS_ent=1.002400   cpu=0.47 min
+
+  --- block_size = 2 ---
+  [p_max=12, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=12, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=12, b=2] p=  6  E=-9.019217  converged=True
+  [p_max=12, b=2] p=  8  E=-10.948070  converged=True
+  [p_max=12, b=2] p= 10  E=-11.278966  converged=True
+  [p_max=12, b=2] p= 12  E=-11.281192  converged=True
+  η=0.940099   RMS_ent=1.045161   cpu=0.49 min
+
+  --- block_size = 3 ---
+  [p_max=12, b=3] p=  3  E=-11.054172  converged=True
+  [p_max=12, b=3] p=  6  E=-11.444454  converged=True
+  [p_max=12, b=3] p=  9  E=-11.729875  converged=True
+  [p_max=12, b=3] p= 12  E=-11.966399  converged=True
+  η=0.997200   RMS_ent=1.003191   cpu=0.70 min
+
+  --- block_size = 4 ---
+  [p_max=12, b=4] p=  4  E=-9.923367  converged=True
+  [p_max=12, b=4] p=  8  E=-10.986089  converged=True
+  [p_max=12, b=4] p= 12  E=-11.841538  converged=True
+  η=0.986795   RMS_ent=0.962209   cpu=0.62 min
+
+  --- block_size = 6 ---
+  [p_max=12, b=6] p=  6  E=-11.716605  converged=True
+  [p_max=12, b=6] p= 12  E=-11.965540  converged=True
+  η=0.997128   RMS_ent=1.010402   cpu=0.84 min
+
+  --- block_size = 12 ---
+  [p_max=12, b=12] p= 12  E=-11.997367  converged=True
+  η=0.999781   RMS_ent=0.999033   cpu=0.57 min
+
+############################################################
+  p_max = 16   block sizes = [1, 2, 4, 8, 16]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=16, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=16, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=16, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=16, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=16, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=16, b=1] p=  6  E=-11.541038  converged=True
+  [p_max=16, b=1] p=  7  E=-11.910670  converged=True
+  [p_max=16, b=1] p=  8  E=-11.962597  converged=True
+  [p_max=16, b=1] p=  9  E=-11.989930  converged=True
+  [p_max=16, b=1] p= 10  E=-11.989933  converged=True
+  [p_max=16, b=1] p= 11  E=-11.989934  converged=True
+  [p_max=16, b=1] p= 12  E=-11.989946  converged=True
+  [p_max=16, b=1] p= 13  E=-11.995233  converged=False
+  [p_max=16, b=1] p= 14  E=-11.996665  converged=True
+  [p_max=16, b=1] p= 15  E=-11.996692  converged=True
+  [p_max=16, b=1] p= 16  E=-11.996838  converged=True
+  η=0.999737   RMS_ent=1.000868   cpu=2.23 min
+
+  --- block_size = 2 ---
+  [p_max=16, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=16, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=16, b=2] p=  6  E=-9.019217  converged=True
+  [p_max=16, b=2] p=  8  E=-10.948070  converged=True
+  [p_max=16, b=2] p= 10  E=-11.278966  converged=True
+  [p_max=16, b=2] p= 12  E=-11.281192  converged=True
+  [p_max=16, b=2] p= 14  E=-11.987431  converged=False
+  [p_max=16, b=2] p= 16  E=-11.998286  converged=True
+  η=0.999857   RMS_ent=1.000840   cpu=2.15 min
+
+  --- block_size = 4 ---
+  [p_max=16, b=4] p=  4  E=-9.923367  converged=True
+  [p_max=16, b=4] p=  8  E=-10.986089  converged=True
+  [p_max=16, b=4] p= 12  E=-11.841538  converged=True
+  [p_max=16, b=4] p= 16  E=-11.998281  converged=False
+  η=0.999857   RMS_ent=1.000138   cpu=1.74 min
+
+  --- block_size = 8 ---
+  [p_max=16, b=8] p=  8  E=-11.920453  converged=True
+  [p_max=16, b=8] p= 16  E=-11.986101  converged=False
+  η=0.998842   RMS_ent=1.004894   cpu=1.04 min
+
+  --- block_size = 16 ---
+  [p_max=16, b=16] p= 16  E=-11.996312  converged=True
+  η=0.999693   RMS_ent=0.999312   cpu=0.89 min
+
+############################################################
+  p_max = 20   block sizes = [1, 2, 4, 5, 10, 20]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=20, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=20, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=20, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=20, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=20, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=20, b=1] p=  6  E=-11.541038  converged=True
+  [p_max=20, b=1] p=  7  E=-11.910670  converged=True
+  [p_max=20, b=1] p=  8  E=-11.962597  converged=True
+  [p_max=20, b=1] p=  9  E=-11.989930  converged=True
+  [p_max=20, b=1] p= 10  E=-11.989933  converged=True
+  [p_max=20, b=1] p= 11  E=-11.989934  converged=True
+  [p_max=20, b=1] p= 12  E=-11.989946  converged=True
+  [p_max=20, b=1] p= 13  E=-11.995233  converged=False
+  [p_max=20, b=1] p= 14  E=-11.996665  converged=True
+  [p_max=20, b=1] p= 15  E=-11.996692  converged=True
+  [p_max=20, b=1] p= 16  E=-11.996838  converged=True
+  [p_max=20, b=1] p= 17  E=-11.996857  converged=True
+  [p_max=20, b=1] p= 18  E=-11.996856  converged=True
+  [p_max=20, b=1] p= 19  E=-11.997396  converged=False
+  [p_max=20, b=1] p= 20  E=-11.997843  converged=True
+  η=0.999820   RMS_ent=1.001166   cpu=4.36 min
+
+  --- block_size = 2 ---
+  [p_max=20, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=20, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=20, b=2] p=  6  E=-9.019217  converged=True
+  [p_max=20, b=2] p=  8  E=-10.948070  converged=True
+  [p_max=20, b=2] p= 10  E=-11.278966  converged=True
+  [p_max=20, b=2] p= 12  E=-11.281192  converged=True
+  [p_max=20, b=2] p= 14  E=-11.987431  converged=False
+  [p_max=20, b=2] p= 16  E=-11.998286  converged=True
+  [p_max=20, b=2] p= 18  E=-11.998277  converged=True
+  [p_max=20, b=2] p= 20  E=-11.999329  converged=True
+  η=0.999944   RMS_ent=1.000330   cpu=3.26 min
+
+  --- block_size = 4 ---
+  [p_max=20, b=4] p=  4  E=-9.923367  converged=True
+  [p_max=20, b=4] p=  8  E=-10.986089  converged=True
+  [p_max=20, b=4] p= 12  E=-11.841538  converged=True
+  [p_max=20, b=4] p= 16  E=-11.998281  converged=False
+  [p_max=20, b=4] p= 20  E=-11.999781  converged=True
+  η=0.999982   RMS_ent=1.000080   cpu=2.60 min
+
+  --- block_size = 5 ---
+  [p_max=20, b=5] p=  5  E=-11.511214  converged=True
+  [p_max=20, b=5] p= 10  E=-11.989052  converged=True
+  [p_max=20, b=5] p= 15  E=-11.998603  converged=True
+  [p_max=20, b=5] p= 20  E=-11.998607  converged=True
+  η=0.999884   RMS_ent=1.000905   cpu=1.45 min
+
+  --- block_size = 10 ---
+  [p_max=20, b=10] p= 10  E=-11.907326  converged=True
+  [p_max=20, b=10] p= 20  E=-11.994763  converged=False
+  η=0.999564   RMS_ent=1.004778   cpu=1.66 min
+
+  --- block_size = 20 ---
+  [p_max=20, b=20] p= 20  E=-11.986575  converged=True
+  η=0.998881   RMS_ent=1.008144   cpu=1.20 min
+
+############################################################
+  p_max = 26   block sizes = [1, 2, 13, 26]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=26, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=26, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=26, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=26, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=26, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=26, b=1] p=  6  E=-11.541038  converged=True
+  [p_max=26, b=1] p=  7  E=-11.910670  converged=True
+  [p_max=26, b=1] p=  8  E=-11.962597  converged=True
+  [p_max=26, b=1] p=  9  E=-11.989930  converged=True
+  [p_max=26, b=1] p= 10  E=-11.989933  converged=True
+  [p_max=26, b=1] p= 11  E=-11.989934  converged=True
+  [p_max=26, b=1] p= 12  E=-11.989946  converged=True
+  [p_max=26, b=1] p= 13  E=-11.995233  converged=False
+  [p_max=26, b=1] p= 14  E=-11.996665  converged=True
+  [p_max=26, b=1] p= 15  E=-11.996692  converged=True
+  [p_max=26, b=1] p= 16  E=-11.996838  converged=True
+  [p_max=26, b=1] p= 17  E=-11.996857  converged=True
+  [p_max=26, b=1] p= 18  E=-11.996856  converged=True
+  [p_max=26, b=1] p= 19  E=-11.997396  converged=False
+  [p_max=26, b=1] p= 20  E=-11.997843  converged=True
+  [p_max=26, b=1] p= 21  E=-11.997844  converged=True
+  [p_max=26, b=1] p= 22  E=-11.999783  converged=False
+  [p_max=26, b=1] p= 23  E=-11.999890  converged=True
+  [p_max=26, b=1] p= 24  E=-11.999895  converged=True
+  [p_max=26, b=1] p= 25  E=-11.999936  converged=True
+  [p_max=26, b=1] p= 26  E=-11.999950  converged=True
+  η=0.999996   RMS_ent=1.000031   cpu=7.82 min
+
+  --- block_size = 2 ---
+  [p_max=26, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=26, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=26, b=2] p=  6  E=-9.019217  converged=True
+  [p_max=26, b=2] p=  8  E=-10.948070  converged=True
+  [p_max=26, b=2] p= 10  E=-11.278966  converged=True
+  [p_max=26, b=2] p= 12  E=-11.281192  converged=True
+  [p_max=26, b=2] p= 14  E=-11.987431  converged=False
+  [p_max=26, b=2] p= 16  E=-11.998286  converged=True
+  [p_max=26, b=2] p= 18  E=-11.998277  converged=True
+  [p_max=26, b=2] p= 20  E=-11.999329  converged=True
+  [p_max=26, b=2] p= 22  E=-11.999343  converged=True
+  [p_max=26, b=2] p= 24  E=-11.999358  converged=True
+  [p_max=26, b=2] p= 26  E=-11.999977  converged=False
+  η=0.999998   RMS_ent=1.000040   cpu=5.43 min
+
+  --- block_size = 13 ---
+  [p_max=26, b=13] p= 13  E=-11.980947  converged=True
+  [p_max=26, b=13] p= 26  E=-11.991336  converged=False
+  η=0.999278   RMS_ent=1.006847   cpu=1.83 min
+
+  --- block_size = 26 ---
+  [p_max=26, b=26] p= 26  E=-11.998907  converged=False
+  η=0.999909   RMS_ent=1.000319   cpu=2.00 min
+
+############################################################
+  p_max = 30   block sizes = [1, 2, 3, 5, 6, 10, 15, 30]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=30, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=30, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=30, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=30, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=30, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=30, b=1] p=  6  E=-11.541038  converged=True
+  [p_max=30, b=1] p=  7  E=-11.910670  converged=True
+  [p_max=30, b=1] p=  8  E=-11.962597  converged=True
+  [p_max=30, b=1] p=  9  E=-11.989930  converged=True
+  [p_max=30, b=1] p= 10  E=-11.989933  converged=True
+  [p_max=30, b=1] p= 11  E=-11.989934  converged=True
+  [p_max=30, b=1] p= 12  E=-11.989946  converged=True
+  [p_max=30, b=1] p= 13  E=-11.995233  converged=False
+  [p_max=30, b=1] p= 14  E=-11.996665  converged=True
+  [p_max=30, b=1] p= 15  E=-11.996692  converged=True
+  [p_max=30, b=1] p= 16  E=-11.996838  converged=True
+  [p_max=30, b=1] p= 17  E=-11.996857  converged=True
+  [p_max=30, b=1] p= 18  E=-11.996856  converged=True
+  [p_max=30, b=1] p= 19  E=-11.997396  converged=False
+  [p_max=30, b=1] p= 20  E=-11.997843  converged=True
+  [p_max=30, b=1] p= 21  E=-11.997844  converged=True
+  [p_max=30, b=1] p= 22  E=-11.999783  converged=False
+  [p_max=30, b=1] p= 23  E=-11.999890  converged=True
+  [p_max=30, b=1] p= 24  E=-11.999895  converged=True
+  [p_max=30, b=1] p= 25  E=-11.999936  converged=True
+  [p_max=30, b=1] p= 26  E=-11.999950  converged=True
+  [p_max=30, b=1] p= 27  E=-11.999976  converged=True
+  [p_max=30, b=1] p= 28  E=-11.999976  converged=True
+  [p_max=30, b=1] p= 29  E=-11.999982  converged=True
+  [p_max=30, b=1] p= 30  E=-11.999982  converged=True
+  η=0.999998   RMS_ent=1.000015   cpu=9.27 min
+
+  --- block_size = 2 ---
+  [p_max=30, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=30, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=30, b=2] p=  6  E=-9.019217  converged=True
+  [p_max=30, b=2] p=  8  E=-10.948070  converged=True
+  [p_max=30, b=2] p= 10  E=-11.278966  converged=True
+  [p_max=30, b=2] p= 12  E=-11.281192  converged=True
+  [p_max=30, b=2] p= 14  E=-11.987431  converged=False
+  [p_max=30, b=2] p= 16  E=-11.998286  converged=True
+  [p_max=30, b=2] p= 18  E=-11.998277  converged=True
+  [p_max=30, b=2] p= 20  E=-11.999329  converged=True
+  [p_max=30, b=2] p= 22  E=-11.999343  converged=True
+  [p_max=30, b=2] p= 24  E=-11.999358  converged=True
+  [p_max=30, b=2] p= 26  E=-11.999977  converged=False
+  [p_max=30, b=2] p= 28  E=-11.999977  converged=True
+  [p_max=30, b=2] p= 30  E=-11.999980  converged=True
+  η=0.999998   RMS_ent=1.000030   cpu=6.17 min
+
+  --- block_size = 3 ---
+  [p_max=30, b=3] p=  3  E=-11.054172  converged=True
+  [p_max=30, b=3] p=  6  E=-11.444454  converged=True
+  [p_max=30, b=3] p=  9  E=-11.729875  converged=True
+  [p_max=30, b=3] p= 12  E=-11.966399  converged=True
+  [p_max=30, b=3] p= 15  E=-11.994722  converged=False
+  [p_max=30, b=3] p= 18  E=-11.999962  converged=False
+  [p_max=30, b=3] p= 21  E=-11.999972  converged=True
+  [p_max=30, b=3] p= 24  E=-11.999973  converged=True
+  [p_max=30, b=3] p= 27  E=-11.999997  converged=True
+  [p_max=30, b=3] p= 30  E=-11.999996  converged=True
+  η=1.000000   RMS_ent=1.000004   cpu=4.30 min
+
+  --- block_size = 5 ---
+  [p_max=30, b=5] p=  5  E=-11.511214  converged=True
+  [p_max=30, b=5] p= 10  E=-11.989052  converged=True
+  [p_max=30, b=5] p= 15  E=-11.998603  converged=True
+  [p_max=30, b=5] p= 20  E=-11.998607  converged=True
+  [p_max=30, b=5] p= 25  E=-11.998645  converged=True
+  [p_max=30, b=5] p= 30  E=-11.999456  converged=True
+  η=0.999955   RMS_ent=1.000285   cpu=3.52 min
+
+  --- block_size = 6 ---
+  [p_max=30, b=6] p=  6  E=-11.716605  converged=True
+  [p_max=30, b=6] p= 12  E=-11.965540  converged=True
+  [p_max=30, b=6] p= 18  E=-11.998326  converged=False
+  [p_max=30, b=6] p= 24  E=-11.999997  converged=True
+  [p_max=30, b=6] p= 30  E=-11.999986  converged=True
+  η=0.999999   RMS_ent=1.000010   cpu=3.98 min
+
+  --- block_size = 10 ---
+  [p_max=30, b=10] p= 10  E=-11.907326  converged=True
+  [p_max=30, b=10] p= 20  E=-11.994763  converged=False
+  [p_max=30, b=10] p= 30  E=-11.999730  converged=False
+  η=0.999977   RMS_ent=1.000612   cpu=3.52 min
+
+  --- block_size = 15 ---
+  [p_max=30, b=15] p= 15  E=-11.974555  converged=True
+  [p_max=30, b=15] p= 30  E=-11.999459  converged=False
+  η=0.999955   RMS_ent=1.000062   cpu=3.02 min
+
+  --- block_size = 30 ---
+  [p_max=30, b=30] p= 30  E=-11.993407  converged=False
+  η=0.999451   RMS_ent=0.999692   cpu=2.28 min
+
+############################################################
+  p_max = 36   block sizes = [1, 2, 3, 4, 6, 9, 12, 18, 36]
+############################################################
+
+  --- block_size = 1 ---
+  [p_max=36, b=1] p=  1  E=-7.886427  converged=True
+  [p_max=36, b=1] p=  2  E=-10.689452  converged=True
+  [p_max=36, b=1] p=  3  E=-11.054172  converged=True
+  [p_max=36, b=1] p=  4  E=-11.529058  converged=True
+  [p_max=36, b=1] p=  5  E=-11.541037  converged=True
+  [p_max=36, b=1] p=  6  E=-11.541038  converged=True
+  [p_max=36, b=1] p=  7  E=-11.910670  converged=True
+  [p_max=36, b=1] p=  8  E=-11.962597  converged=True
+  [p_max=36, b=1] p=  9  E=-11.989930  converged=True
+  [p_max=36, b=1] p= 10  E=-11.989933  converged=True
+  [p_max=36, b=1] p= 11  E=-11.989934  converged=True
+  [p_max=36, b=1] p= 12  E=-11.989946  converged=True
+  [p_max=36, b=1] p= 13  E=-11.995233  converged=False
+  [p_max=36, b=1] p= 14  E=-11.996665  converged=True
+  [p_max=36, b=1] p= 15  E=-11.996692  converged=True
+  [p_max=36, b=1] p= 16  E=-11.996838  converged=True
+  [p_max=36, b=1] p= 17  E=-11.996857  converged=True
+  [p_max=36, b=1] p= 18  E=-11.996856  converged=True
+  [p_max=36, b=1] p= 19  E=-11.997396  converged=False
+  [p_max=36, b=1] p= 20  E=-11.997843  converged=True
+  [p_max=36, b=1] p= 21  E=-11.997844  converged=True
+  [p_max=36, b=1] p= 22  E=-11.999783  converged=False
+  [p_max=36, b=1] p= 23  E=-11.999890  converged=True
+  [p_max=36, b=1] p= 24  E=-11.999895  converged=True
+  [p_max=36, b=1] p= 25  E=-11.999936  converged=True
+  [p_max=36, b=1] p= 26  E=-11.999950  converged=True
+  [p_max=36, b=1] p= 27  E=-11.999976  converged=True
+  [p_max=36, b=1] p= 28  E=-11.999976  converged=True
+  [p_max=36, b=1] p= 29  E=-11.999982  converged=True
+  [p_max=36, b=1] p= 30  E=-11.999982  converged=True
+  [p_max=36, b=1] p= 31  E=-11.999976  converged=True
+  [p_max=36, b=1] p= 32  E=-11.999973  converged=True
+  [p_max=36, b=1] p= 33  E=-11.999980  converged=True
+  [p_max=36, b=1] p= 34  E=-11.999985  converged=True
+  [p_max=36, b=1] p= 35  E=-11.999978  converged=True
+  [p_max=36, b=1] p= 36  E=-11.999982  converged=True
+  η=0.999999   RMS_ent=1.000008   cpu=12.68 min
+
+  --- block_size = 2 ---
+  [p_max=36, b=2] p=  2  E=-7.000000  converged=True
+  [p_max=36, b=2] p=  4  E=-8.163668  converged=True
+  [p_max=36, b=2] p=  6  E=-9.019217  converged=True
+  [p_max=36, b=2] p=  8  E=-10.948070  converged=True
+  [p_max=36, b=2] p= 10  E=-11.278966  converged=True
+  [p_max=36, b=2] p= 12  E=-11.281192  converged=True
+  [p_max=36, b=2] p= 14  E=-11.987431  converged=False
+  [p_max=36, b=2] p= 16  E=-11.998286  converged=True
+  [p_max=36, b=2] p= 18  E=-11.998277  converged=True
+  [p_max=36, b=2] p= 20  E=-11.999329  converged=True
+  [p_max=36, b=2] p= 22  E=-11.999343  converged=True
+  [p_max=36, b=2] p= 24  E=-11.999358  converged=True
+  [p_max=36, b=2] p= 26  E=-11.999977  converged=False
+  [p_max=36, b=2] p= 28  E=-11.999977  converged=True
+  [p_max=36, b=2] p= 30  E=-11.999980  converged=True
+  [p_max=36, b=2] p= 32  E=-11.999980  converged=True
+  [p_max=36, b=2] p= 34  E=-11.999984  converged=True
+  [p_max=36, b=2] p= 36  E=-11.999980  converged=True
+  η=0.999998   RMS_ent=1.000017   cpu=7.61 min
+
+  --- block_size = 3 ---
+  [p_max=36, b=3] p=  3  E=-11.054172  converged=True
+  [p_max=36, b=3] p=  6  E=-11.444454  converged=True
+  [p_max=36, b=3] p=  9  E=-11.729875  converged=True
+  [p_max=36, b=3] p= 12  E=-11.966399  converged=True
+  [p_max=36, b=3] p= 15  E=-11.994722  converged=False
+  [p_max=36, b=3] p= 18  E=-11.999962  converged=False
+  [p_max=36, b=3] p= 21  E=-11.999972  converged=True
+  [p_max=36, b=3] p= 24  E=-11.999973  converged=True
+  [p_max=36, b=3] p= 27  E=-11.999997  converged=True
+  [p_max=36, b=3] p= 30  E=-11.999996  converged=True
+  [p_max=36, b=3] p= 33  E=-11.999993  converged=True
+  [p_max=36, b=3] p= 36  E=-11.999990  converged=True
+  η=0.999999   RMS_ent=1.000011   cpu=5.23 min
+
+  --- block_size = 4 ---
+  [p_max=36, b=4] p=  4  E=-9.923367  converged=True
+  [p_max=36, b=4] p=  8  E=-10.986089  converged=True
+  [p_max=36, b=4] p= 12  E=-11.841538  converged=True
+  [p_max=36, b=4] p= 16  E=-11.998281  converged=False
+  [p_max=36, b=4] p= 20  E=-11.999781  converged=True
+  [p_max=36, b=4] p= 24  E=-11.999993  converged=True
+  [p_max=36, b=4] p= 28  E=-11.999995  converged=True
+  [p_max=36, b=4] p= 32  E=-11.999996  converged=True
+  [p_max=36, b=4] p= 36  E=-11.999997  converged=True
+  η=1.000000   RMS_ent=1.000004   cpu=4.98 min
+
+  --- block_size = 6 ---
+  [p_max=36, b=6] p=  6  E=-11.716605  converged=True
+  [p_max=36, b=6] p= 12  E=-11.965540  converged=True
+  [p_max=36, b=6] p= 18  E=-11.998326  converged=False
+  [p_max=36, b=6] p= 24  E=-11.999997  converged=True
+  [p_max=36, b=6] p= 30  E=-11.999986  converged=True
+  [p_max=36, b=6] p= 36  E=-11.999995  converged=True
+  η=1.000000   RMS_ent=1.000003   cpu=5.29 min
+
+  --- block_size = 9 ---
+  [p_max=36, b=9] p=  9  E=-11.977423  converged=True
+  [p_max=36, b=9] p= 18  E=-11.989436  converged=False
+  [p_max=36, b=9] p= 27  E=-11.998281  converged=False
+  [p_max=36, b=9] p= 36  E=-11.999461  converged=False
+  η=0.999955   RMS_ent=1.000309   cpu=5.04 min
+
+  --- block_size = 12 ---
+  [p_max=36, b=12] p= 12  E=-11.997367  converged=True
+  [p_max=36, b=12] p= 24  E=-11.999155  converged=True
+  [p_max=36, b=12] p= 36  E=-11.999548  converged=False
+  η=0.999962   RMS_ent=1.000938   cpu=3.24 min
+
+  --- block_size = 18 ---
+  [p_max=36, b=18] p= 18  E=-11.996641  converged=False
+  [p_max=36, b=18] p= 36  E=-11.999616  converged=False
+  η=0.999968   RMS_ent=1.000239   cpu=3.04 min
+
+  --- block_size = 36 ---
+  [p_max=36, b=36] p= 36  E=-11.991169  converged=False
+  η=0.999264   RMS_ent=1.000529   cpu=1.88 min
+
+Data saved to job_12.npy

@@ -1,0 +1,130 @@
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=0.01  (J_z/J_x = 0.0100)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -2.01000000
+  ED   energy  : -2.01000000
+  QAOA energy  : -2.01000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : -0.000000
+  RMS entropy  : 0.253795
+  cpu time     : 0.00 min
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=0.05  (J_z/J_x = 0.0500)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -2.05000000
+  ED   energy  : -2.05000000
+  QAOA energy  : -2.05000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : -0.000000
+  RMS entropy  : 0.604937
+  cpu time     : 0.01 min
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=0.2  (J_z/J_x = 0.2000)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -2.20000000
+  ED   energy  : -2.20000000
+  QAOA energy  : -2.20000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : -0.000000
+  RMS entropy  : 0.141859
+  cpu time     : 0.01 min
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=1  (J_z/J_x = 1.0000)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -3.00000000
+  ED   energy  : -3.00000000
+  QAOA energy  : -3.00000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : -0.000000
+  RMS entropy  : 0.702868
+  cpu time     : 0.01 min
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=5  (J_z/J_x = 5.0000)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -7.00000000
+  ED   energy  : -7.00000000
+  QAOA energy  : -7.00000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : 0.000000
+  RMS entropy  : 0.081121
+  cpu time     : 0.01 min
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=10  (J_z/J_x = 10.0000)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -12.00000000
+  ED   energy  : -12.00000000
+  QAOA energy  : -12.00000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : -0.000000
+  RMS entropy  : 0.263625
+  cpu time     : 0.02 min
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=50  (J_z/J_x = 50.0000)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -52.00000000
+  ED   energy  : -52.00000000
+  QAOA energy  : -52.00000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : 0.000000
+  RMS entropy  : 0.706821
+  cpu time     : 0.02 min
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=100  (J_z/J_x = 100.0000)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -102.00000000
+  ED   energy  : -102.00000000
+  QAOA energy  : -102.00000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : -0.000000
+  RMS entropy  : 0.253795
+  cpu time     : 0.02 min
+
+=======================================================
+  J_x=1.0  J_y=1.0  J_z=500  (J_z/J_x = 500.0000)
+=======================================================
+  H_M ground state energy : -2.000000
+  Weight in one-magnon sector: 1.0000
+  Converged: True   E = -502.00000000
+  ED   energy  : -502.00000000
+  QAOA energy  : -502.00000000
+  η            : 1.00000000
+  χ (ED)       : 0.000000
+  χ (QAOA)     : -0.000000
+  RMS entropy  : 0.706821
+  cpu time     : 0.03 min
+
+Saved to job_8.npy
+
+Task 8 completed.

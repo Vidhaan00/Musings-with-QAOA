@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/vidhaan/tsp/code.py", line 367, in <module>
+    prob=sample_mps(mps, 2000)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vidhaan/tsp/code.py", line 231, in sample_mps
+    val = np.real((tmp @ env_r @ tmp.conj().T)[0,0])
+                   ~~~~^~~~~~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 1 is different from 2)

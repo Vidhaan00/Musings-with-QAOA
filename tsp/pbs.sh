@@ -1,0 +1,15 @@
+
+#! /bin/bash
+#PBS -N QAOA_TSP_5
+#PBS -l nodes=1:ppn=32
+#PBS -l mem=3GB
+###PBS -l walltime=00:01:00
+#PBS -q workq
+###PBS -J 1-50
+###PBS -j oe
+###PBS -o stdout.log
+###PBS -e stderr.log
+
+cd $PBS_O_WORKDIR
+source /opt/intel/oneapi/setvars.sh
+python code_4.py  > output_4.log 2> error_.log

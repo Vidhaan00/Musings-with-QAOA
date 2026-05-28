@@ -1,0 +1,12 @@
+
+── Sanity checks ───────────────────────────────────────────
+  |+>^n energy      : -5.000000  expected -5.000000  OK
+  Entropy after ZZ  : 1.000000  expected in (0,1]  OK
+  Energy cross-check: MPS=-5.102163  ED=-5.102163  OK
+  Entropy cross-check: MPS=0.427502  ED=0.427502  OK
+────────────────────────────────────────────────────────────
+
+ED  n=15 ...
+  E_ED = -18.743661
+
+ED  n=20 ...
